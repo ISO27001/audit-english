@@ -1,4 +1,4 @@
-# Audit English Trainer V2.1 – iPhone Edition
+# Audit English Trainer V2.4 – iPhone Edition
 
 ## GitHub Pages (einmalig)
 1. ZIP entpacken. Auf github.com anmelden und ein neues Repository `audit-english` erstellen. Für GitHub Free ein öffentliches Repository verwenden. Keine vertraulichen Unternehmensdaten hochladen.
@@ -20,3 +20,11 @@ Vor Updates Lernstand sichern. Dateien im selben Repository ersetzen. Bei Änder
 
 ## Datenschutz und Grenzen
 Kein Backend, keine Analyse- oder Tracking-Skripte, keine externen Bibliotheken. GitHub erhält normale HTTP-Zugriffsdaten. Das öffentliche Repository enthält die Lerninhalte, nicht den lokal gespeicherten Lernstand. Beispielsätze sind Übungsbeispiele. Ein echter iPhone-Test steht aus.
+
+## V2.4
+Kopfbereich entfernt, Abstaende reduziert. Bestehende Webadresse und Lernstand bleiben unveraendert.
+
+Version 2.4: Kompakte Symbolbuttons mit zugänglichen Beschriftungen.
+
+## Updateverwaltung V2.4
+Alle Dateien inklusive version.json ins bestehende Repository hochladen. Die App zeigt unten die aktive Version und eine manuelle Updateprüfung (Kreispfeil). Beim Start und bei Rückkehr in die App wird automatisch geprüft. Ist ein neuer Worker bereit, erscheint ein Download-Symbol; antippen, um ihn zu aktivieren. Der Lernstand bleibt bei gleicher URL und unverändertem lokalen Speicher erhalten. Beim erstmaligen Wechsel von V2.3 kann ein erneuter Online-Start nötig sein, da der alte Worker noch keine Updateoberfläche besitzt. Vorher Lernstand exportieren. Bei zukünftigen Releases APP_VERSION, version.json und CACHE gemeinsam erhöhen. GitHub-Deployment vollständig abwarten. Offline- und Updateverhalten auf dem iPhone testen.
